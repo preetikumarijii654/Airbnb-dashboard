@@ -33,4 +33,4 @@ From all city Mexico are best in all same as with Rio de Janeiro except in value
 
 Over two-thirds of Airbnb hosts are fully verified, and nearly all provide at least one trust signal—keeping anonymous profiles to a minimum.
 
-
+https://github.com/preetikumarijii654/Airbnb-dashboard/blob/main/Screenshot%202026-12-28%20212344.png
